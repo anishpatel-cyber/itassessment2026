@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">TechNova</div>
+        <nav class="primary-nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+            <a href="links.html">Resources</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Image Slider in Banner -->
+        <div class="slider-container">
+            <div class="slide fade" style="display: block;">
+                <img src="images/tech-motherboard-banner.avif" alt="Tech Motherboard Banner">
+                <div class="caption">Welcome to the Future</div>
+            </div>
+            <div class="slide fade" style="display: none;">
+                <img src="images/digital-matrixflow.avif" alt="Digital Matrix Flow Banner">
+                <div class="caption">Advanced Artificial Intelligence</div>
+            </div>
+            <div class="slide fade" style="display: none;">
+                <img src="images/global-network.avif" alt="Global Network Banner">
+                <div class="caption">Global Networking Solutions</div>
+            </div>
+             <div class="slide fade" style="display: none;">
+                <img src="images/futuristic-cityscape.avif" alt="Futuristic Cityscape">
+                <div class="caption">Innovating Tomorrow's Digital Solutions</div>
+            </div>
+            <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+            <a class="next" onclick="changeSlide(1)">&#10095;</a>
+        </div>
+
+        <section class="intro">
+            <h1>Welcome to TechNova Solutions</h1>
+            <p>We are a leading IT agency specializing in forward-thinking cyber infrastructure, bringing tomorrow's technology today.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <p>Site Name: TechNova Solutions</p>
+            <p>Address: <span class="tech-text">Mahalaxmi Nagarpalika 5, Tikathali, Lalitpur</span></p>
+            <p>Email: <a href="mailto:info@technova.com">info@technova.com</a></p>
+        </div>
+        <nav class="secondary-nav">
+            <a href="index.html">Home</a> | 
+            <a href="about.html">About</a> | 
+            <a href="services.html">Services</a> | 
+            <a href="gallery.html">Gallery</a> | 
+            <a href="contact.html">Contact</a> |
+            <a href="links.html">Resources</a>
+        </nav>
+        <p><a href="https://example.com" target="_blank" class="external-link">Visit our partner site</a></p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
