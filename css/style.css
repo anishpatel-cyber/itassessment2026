@@ -10,7 +10,7 @@
     --glass-border: rgba(255, 255, 255, 0.1);
 }
 
-/* Global Aesthetics and Typography */
+
 body {
     background-color: var(--bg-color);
     background-image: 
@@ -151,7 +151,7 @@ a.external-link { color: #ff3366; font-weight: bold;}
     box-shadow: 0 10px 25px rgba(0, 240, 255, 0.15);
 }
 
-/* Glassmorphism Pricing Table */
+/* Pricing Table */
 .pricing-table {
     width: 100%;
     border-collapse: separate;
